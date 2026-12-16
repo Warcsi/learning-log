@@ -1,0 +1,22 @@
+# secrets & keys
+.env
+*.env
+*.key
+*.pem
+*.ppk
+*.ovpn
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

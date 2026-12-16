@@ -1,0 +1,16 @@
+# Copy this file to systems.yaml and fill in your own systems.
+# systems.yaml is git-ignored, because it holds host names, clients and users.
+# No passwords go in here: store them once per system in Windows Credential Manager
+#   uv run keyring set rsm-agent/<SYSTEM> <USER>
+
+systems:
+  DEV:                          # system alias, used in commands and reports
+    ashost: dev.example.local   # application server host
+    sysnr: "05"                 # instance number
+    client: "010"               # client
+    user: RFC_READER            # RFC user with read-only authorizations
+    lang: EN
+    report:                     # optional: controls the report mail
+      customer: Example Customer
+      installation: DEV / Example Customer
+      language: en              # "de" or "en"

@@ -1,0 +1,21 @@
+# Python and uv
+.venv/
+__pycache__/
+*.pyc
+ 
+# SAP NW RFC SDK: licence-gated, every user downloads their own copy
+nwrfcsdk/
+ 
+# Customer data and internal material
+systems.yaml
+reports/
+ 
+# RFC SDK trace files (can contain connection details)
+*.log
+ 
+# VS Code: keep only the shared MCP config
+.vscode/*
+!.vscode/mcp.json
+ 
+# Local secrets
+.env
