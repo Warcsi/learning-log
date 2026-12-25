@@ -11,7 +11,7 @@ Understanding the what an SQLI vulnerability is how it is exploited what it affe
 ## How I found / exploited it (labs)
 Labs tended to give a specific area and type of injection to execute based on the learning path it makes it pretty easy to exploit.
 
-##Types of SQLi
+## Types of SQLi
 In-band SQLi:
 Gather data and display the data in the same communication channel
 
@@ -29,7 +29,7 @@ The attacker uses time passed between request and response to determine weather 
 This can tell the attacker weather the request reached or maybe even been processed in the databank
 
 	
-##How it works
+## How it works
 Usually due to unescaped/unparsed character strings being able to be entered in an App or Web Interface that are then directly passed onto the SQL Statement, this allows the statement to be modified sections of a statement to be made invalid or added to.
 
 ## How to fix it
